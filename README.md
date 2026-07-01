@@ -1,0 +1,2 @@
+# stant
+Stant package installer
